@@ -1,0 +1,1117 @@
+{
+ "source": "Dickeya_fangzhongdai_OPEP_IA_20260820.xlsx",
+ "questions": [
+  {
+   "id": "D1",
+   "row": 5,
+   "preId": "es1",
+   "section": "Pest Damage",
+   "text": "Does infection by this organism generally/commonly lead to plant death?",
+   "options": [
+    {
+     "code": "yes",
+     "label": ""
+    },
+    {
+     "code": "no",
+     "label": ""
+    },
+    {
+     "code": "?",
+     "label": "unknown"
+    }
+   ],
+   "guidance": "Answer based on main hosts. Seedling mortality applies. Seed sterility does NOT apply. Host mortality during abnormal conditions - answer 'no' with elevated uncertainty. Premature senescence for pests that occur on only  annual hosts - answer '?'.",
+   "parent": null,
+   "cleared": {
+    "answer": "yes",
+    "uncertainty": "negl",
+    "altI": null,
+    "altII": null,
+    "evidence": "Dickeya fangzhongdai commonly causes plant death in many species, including Pyrus pyrifolia (pear) (Tian et al., 2020), Allium cepa (onion) (Ma et al., 2020), Belamcanda chinensis (blackberry lily) (Yang et al., 2023), Pinellia ternata (crowdipper) (Wang et al., 2021), and the orchids Dendrobium anosmum (Chi et al., 2022; Nguyen et al., 2022), D. nobile (Balamurgan et al., 2020), Paphiopedilum concolor (Chi et al., 2022; Nguyen et al., 2022), Phalaenopsis amabilis (Chi et al., 2022; Nguyen et al., 2022), and P. aphrodite (Shen et al., 2019).",
+    "reviewer": "SP: Belamcanda chinensis also (yang 2023) and banxia \"The whole plant was macerated and collapsed within a few days\" Wang 2021? \nRDN: Added"
+   }
+  },
+  {
+   "id": "D2",
+   "row": 6,
+   "preId": "es18e",
+   "section": "Pest Damage",
+   "text": "The typical/commonly observed proportion of affected tissue on an individual plant caused by this pathogen is:",
+   "options": [
+    {
+     "code": "a",
+     "label": "High (Greater than 30 percent of plant tissue is affected/damaged, the entire plant is affected by the disease, and/or the plants are killed)"
+    },
+    {
+     "code": "b",
+     "label": "Medium (Between 10 and 30 percent of plant tissue is affected/damaged)"
+    },
+    {
+     "code": "c",
+     "label": "Low (Less than 10 percent of plant tissue is affected, damage is limited to minor symptoms such as small leaf lesions)"
+    },
+    {
+     "code": "?",
+     "label": "unknown"
+    },
+    {
+     "code": "na",
+     "label": "Viruses, Phytoplasmas, or viroids"
+    }
+   ],
+   "guidance": "Answer based on main host or most severely impacted host under normal management practices. Consider above and below plant parts. Damage on mature plants outweighs evidence from seedlings. Answer should be supported by multiple reports.",
+   "parent": null,
+   "cleared": {
+    "answer": "a",
+    "uncertainty": "negl",
+    "altI": "b",
+    "altII": "b",
+    "evidence": "Dickeya fangzhongdai commonly kills orchids, pear trees, onion plants, and banana plants (Balamurgan et al., 2020; Chi et al., 2022; Ma et al., 2020; Shen et al., 2019; Tian et al., 2020; Toaza et al., 2025). ‘b’ is chosen as the alternate answer because D. fangzhongdai does not necessarily kill all of its hosts. For example, orchid leaves with soft rot may be removed (Nguyen et al., 2022), and it is unclear to what extent this may prevent plant death. Also, D. fangzhongdai causes fruit rot of jackfruit (Jaffar et al., 2018), which would be a smaller portion of the affected plant.",
+    "reviewer": "SP. I agree with A, even maybe b,b. Does it kill banana plants?  in Toaza 2025: rot of internal tissue of the psudostem I think would kill the plant, probably.  If you think it kills the plant then add it to D1 as well. And maybe adding a statement here as well.\nRDN: You're right. I forgot that we were supposed to primarily consider the main host or most severely impacted. I reduced the uncertainty and changed the second alternate answer to 'b'"
+   }
+  },
+  {
+   "id": "D3",
+   "row": 7,
+   "preId": "es3",
+   "section": "Pest Damage",
+   "text": "Is the observed disease incidence (the proportion of infected plants in a population) typically greater than 40 percent?",
+   "options": [
+    {
+     "code": "yes",
+     "label": ""
+    },
+    {
+     "code": "no",
+     "label": ""
+    },
+    {
+     "code": "?",
+     "label": "unknown"
+    },
+    {
+     "code": "na",
+     "label": "Nematodes"
+    }
+   ],
+   "guidance": "Answer based on main host or most severely impacted host under normal management practices. Use the median of the range of prevalences. Answer should be supported by multiple reports. Include asymptomatic hosts.",
+   "parent": null,
+   "cleared": {
+    "answer": "no",
+    "uncertainty": "high",
+    "altI": null,
+    "altII": null,
+    "evidence": "It is likely that disease incidence is typically under 40%. Disease incidence has been reported at 2-20% for banana (Liu et al., 2025; Toaza et al., 2025; Yang et al., 2021), 10% for Phalaenopsis soft rot (Shen et al., 2019), up to 30% for taro (Huang et al., 2021), 9-35% for the orchids Dendrobium anosmum, Phalaenopsis amabilis and Paphiopedilum concolor (Nguyen et al., 2022), and 21% for potato tubers (van der Wolf et al., 2022).\n\nUncertainty is increased because there are some reports with higher disease incidence, including 20-50% for mango (Han et al., 2025), 50% for Welsh onion (Tsai et al., 2019), 56% for crowdipper (Pinellia ternata) (Wang et al., 2021) and over 70% for Dendrobium nobile (Balamurgan et al., 2020).",
+    "reviewer": "SP: I agree, I wonder if  we have to consider incrising the uncertainty  because incidence in this paper is 20-50% Han, Z., Zheng, H., Lin, Y., Xie, C., Wu, W., Miao, W., & Lin, C. (2025). First Report of Bacterial dieback of Mango Caused by Dickeya fangzhongdai in China. Plant Disease, (ja). \nRDN: I added this reference and increased the uncertainty.\nLEQ: Suggestion to also mention jackfruit incidence here.\nRDN: Jaffar et al. (2018) says, \"New incidence of fruit rot disease was reported in late\n2016 in cultivated area of jackfruit in Pekan and Rompin, Pahang. It was reported that 60% of the cultivated area was affected by this new disease.\"\nI'm not sure this is disease incidence. It sounds like it may be the percent of area that has some unknown amount of disease.\n\nI added a new publication for banana disease incidence though."
+   }
+  },
+  {
+   "id": "D4",
+   "row": 8,
+   "preId": "es4",
+   "section": "Pest Damage",
+   "text": "How frequently does this pathogen cause severe damage (either currently or in the past):",
+   "options": [
+    {
+     "code": "a",
+     "label": "Frequently"
+    },
+    {
+     "code": "b",
+     "label": "Occasionally"
+    },
+    {
+     "code": "c",
+     "label": "Rarely"
+    },
+    {
+     "code": "d",
+     "label": "Never"
+    },
+    {
+     "code": "?",
+     "label": "Unknown"
+    }
+   ],
+   "guidance": "'Severe' means it is described as 'serious', >25% or 'high' losses, or causes at least some mortality. Frequency of outbreaks is not tied to one place. Lower the frequency if linked to susceptible cultivars. Answer 'occasionally' if only available evidence indicates outbreaks are related to unique environmental conditions.",
+   "parent": null,
+   "cleared": {
+    "answer": "a",
+    "uncertainty": "mod",
+    "altI": "b",
+    "altII": "b",
+    "evidence": "It is likely that D. fangzhongdai frequently causes severe damage. Although we could not find explicit quantitative information on yield losses, D. fangzhongdai commonly causes at least some mortality of Pyrus pyrifolia, Dendrobium anosmum, D. nobile, Phalaenopsis amabilis, P. aphrodite, Paphiopedilum concolor, Pinellia ternata, and Musa sp. (Balamurgan et al., 2020; Chi et al., 2022; Choi et al., 2021; Ržišnik, 2021; Shen et al., 2019; Tian et al., 2016; Tian et al., 2020; Toaza et al., 2025; Wang et al., 2021). Dickeya fangzhongdai also causes jackfruit internal rot, and is described as one of several bacteria causing major jackfruit losses in Malaysia (Jaffar et al., 2018). Uncertainty is increased and ‘b’ is chosen as the alternate answer because of a lack of quantitative data in the literature.",
+    "reviewer": "LEQ: I think the jackfruit internal rot would also create yield losses, in addition to the mortality already mentioned for other hosts (those fruit look nasty!)\nRDN: Added"
+   }
+  },
+  {
+   "id": "D5",
+   "row": 9,
+   "preId": "es5",
+   "section": "Pest Damage",
+   "text": "How is this organism described in the literature?",
+   "options": [
+    {
+     "code": "a",
+     "label": "\"serious,\" \"major,\" or \"significant\" with specific information on the type of damage and data on losses"
+    },
+    {
+     "code": "b",
+     "label": "\"serious,\" \"major,\" or \"significant\" but without specific information on losses"
+    },
+    {
+     "code": "c",
+     "label": "\"minor\""
+    },
+    {
+     "code": "d",
+     "label": "A minor pathogen that can occasionally become serious or \"economically significant\" under the right conditions; or was a major pathogen in the past, but is now considered minor"
+    },
+    {
+     "code": "e",
+     "label": "not a problem OR there is no information on status of the organism in the literature"
+    },
+    {
+     "code": "?",
+     "label": "Unknown or conflicting evidence"
+    }
+   ],
+   "guidance": "There must be multiple reports in the literature for an answer of \"a\". Yield and economic losses can be considered here.",
+   "parent": null,
+   "cleared": {
+    "answer": "a",
+    "uncertainty": "mod",
+    "altI": "b",
+    "altII": "b",
+    "evidence": "Dickeya fangzhongdai is described as aggressive (Alič et al., 2024), destructive (Chen et al., 2020; Chen et al., 2019), serious (Chen et al., 2020), and devastating (Chen et al., 2020; Tian et al., 2020). Dickeya fangzhongdai is described as responsible for significant economic losses in commercial orchid growing facilities (Ržišnik, 2021). There are numerous studies on the type of damage caused by D. fangzhongdai. Dickeya fangzhongdai commonly kills orchids, pear trees, onion plants, and banana plants (Balamurgan et al., 2020; Chi et al., 2022; Ma et al., 2020; Shen et al., 2019; Tian et al., 2020; Toaza et al., 2025). Additionally, it causes fruit rot of jackfruit (Jaffar et al., 2018).\n\nUncertainty is increased and ‘b’ is chosen as the alternate answer because although there is information about the type of damage caused by this pathogen, quantitative information on yield losses is much more limited. There is some information on disease incidence, and in some cases disease incidence is likely to be similar to yield losses, but we could not find explicit quantification of yield losses in the literature. For example, Balamurgan et al. (2020) reports a disease incidence over 70% in an outbreak of severe soft rot of the orchid Dendrobium nobile. In this case, disease incidence is likely to be similar to yield losses, but yield losses are not explicitly quantified.",
+    "reviewer": ""
+   }
+  },
+  {
+   "id": "D6",
+   "row": 10,
+   "preId": "es7",
+   "section": "Pest Damage",
+   "text": "In unmitigated conditions, this organism causes losses up to:",
+   "options": [
+    {
+     "code": "a",
+     "label": "> 50%"
+    },
+    {
+     "code": "b",
+     "label": "26-50%"
+    },
+    {
+     "code": "c",
+     "label": "10-25%"
+    },
+    {
+     "code": "d",
+     "label": "< 10%"
+    },
+    {
+     "code": "?",
+     "label": "No data available"
+    }
+   ],
+   "guidance": "Agricultural - primary market; Evironmental -biomass losses. Choose highest value, unless outlier/unreliable. Describe variability and match uncertainty to range of variability. If a vector (e.g., nematodes), also include damage from the vectored pathogen.",
+   "parent": null,
+   "cleared": {
+    "answer": "a",
+    "uncertainty": "mod",
+    "altI": "b",
+    "altII": "c",
+    "evidence": "In unmitigated conditions, D. fangzhongdai causes losses over 50%. Balamurgan et al. (2020) reports a disease incidence over 70% in an outbreak of severe soft rot of the orchid Dendrobium nobile. Wang et al. (2021) reports 56% disease incidence for crowdipper (a traditional Chinese herb), and describes infected plants as macerated within just a few days. In these cases, although yield losses are not explicitly quantified, losses are likely to be similar to disease incidence. Uncertainty is increased due to lack of explicit quantification of yield losses in the literature.",
+    "reviewer": ""
+   }
+  },
+  {
+   "id": "D7",
+   "row": 11,
+   "preId": "es9",
+   "section": "Pest Damage",
+   "text": "Regarding the environment, this organism:",
+   "options": [
+    {
+     "code": "a",
+     "label": "causes major damage to the environment - i.e., severely damages a keystone species and/or causes structural changes to the environment and natural sytems"
+    },
+    {
+     "code": "b",
+     "label": "causes some damage to the environment - i.e., causes some impacts to environmental hosts, but without causing overarching impacts to an entire system"
+    },
+    {
+     "code": "c",
+     "label": "does not impact the environment"
+    },
+    {
+     "code": "?",
+     "label": "Unknown, or conflicting information"
+    }
+   ],
+   "guidance": "If a vector (e.g., nematodes), also include info from the vectored pathogen.",
+   "parent": null,
+   "cleared": {
+    "answer": "c",
+    "uncertainty": "low",
+    "altI": "b",
+    "altII": "b",
+    "evidence": "We could find no evidence that D. fangzhongdai impacts the environment; the majority of the reports of D. fangzongdai have been in commercial hosts.",
+    "reviewer": ""
+   }
+  },
+  {
+   "id": "D8",
+   "row": 12,
+   "preId": "es15",
+   "section": "Pest Damage",
+   "text": "Has this pathogen destroyed an entire industry, completely eliminated a plant species from an area, resulted in extraordinary production changes, caused severe human impacts, or severely threatened a native species?",
+   "options": [
+    {
+     "code": "yes",
+     "label": ""
+    },
+    {
+     "code": "no",
+     "label": ""
+    },
+    {
+     "code": "?",
+     "label": ""
+    }
+   ],
+   "guidance": "'Yes' only for pathogens with extreme impacts. Absence of evidence for well known pest is evidence for 'no.'",
+   "parent": null,
+   "cleared": {
+    "answer": "no",
+    "uncertainty": "negl",
+    "altI": null,
+    "altII": null,
+    "evidence": "We could find no evidence of such extreme impacts due to D. fangzhongdai.",
+    "reviewer": ""
+   }
+  },
+  {
+   "id": "D9a",
+   "row": 14,
+   "preId": null,
+   "section": "Pest Damage",
+   "text": "a) Host mortality of primary perennial woody hosts? (Answer N/A if primary hosts are annual crops or perennial crops grown as annual)",
+   "options": [
+    {
+     "code": "a",
+     "label": "If the organism commonly causes this type of damage"
+    },
+    {
+     "code": "b",
+     "label": "If the organism occasionally causes this type of damage"
+    },
+    {
+     "code": "c",
+     "label": "There is no evidence that the organism causes this type of damage"
+    },
+    {
+     "code": "?",
+     "label": "Unknown, conflicting information, or reason to believe damage could occur but direct evidence is lacking"
+    }
+   ],
+   "guidance": "This relates to impacts on both commercial and non-commercial hosts. If death in seedling is common answer 'a'.",
+   "parent": {
+    "text": "Does the damage caused by the organism result in the following types of damage? Answer:",
+    "guidance": "If a vector (e.g., nematodes), also include info from the vectored pathogen."
+   },
+   "cleared": {
+    "answer": "a",
+    "uncertainty": "negl",
+    "altI": "b",
+    "altII": "b",
+    "evidence": "Dickeya fangzhongdai commonly causes cankers, branch die-back, and eventually kills pear trees (Choi et al., 2021; Tian et al., 2016; Tian et al., 2020).",
+    "reviewer": ""
+   }
+  },
+  {
+   "id": "D9b",
+   "row": 15,
+   "preId": "b",
+   "section": "Pest Damage",
+   "text": "b) Yield losses due to reduced productivity of the plant?",
+   "options": [
+    {
+     "code": "a",
+     "label": "If the organism commonly causes this type of damage"
+    },
+    {
+     "code": "b",
+     "label": "If the organism occasionally causes this type of damage"
+    },
+    {
+     "code": "c",
+     "label": "There is no evidence that the organism causes this type of damage"
+    },
+    {
+     "code": "?",
+     "label": "Unknown, conflicting information, or reason to believe damage could occur but direct evidence is lacking"
+    }
+   ],
+   "guidance": "The organism directly or indirectly reduces the output (number produced, pre-harvest) of the commercial portion(s) of the plant. Examples of this type of impact include premature fruit drop, prevention of fruit set, prevention of the filling of grain, or reduction in tree growth. If experimental data on yield loss is unavailable but damage does occur, consider using higher uncertainty. Include mortality of annual hosts in this question. If pathogen causes a slow death (> 5 years) of trees grown for timber, fiber, or other wood products, this can be used as evidence of loss of productivity.",
+   "parent": {
+    "text": "Does the damage caused by the organism result in the following types of damage? Answer:",
+    "guidance": "If a vector (e.g., nematodes), also include info from the vectored pathogen."
+   },
+   "cleared": {
+    "answer": "a",
+    "uncertainty": "low",
+    "altI": "b",
+    "altII": "b",
+    "evidence": "Dickeya fangzhongdai commonly causes yield losses due to reduced plant productivity. It causes significant economic losses due to soft rot of various orchids, including Dendrobium anosmum, D. nobile, Phalaenopsis amabilis, P. aphrodite, and Paphiopedilum concolor, leading to plant death (Balamurgan et al., 2020; Chi et al., 2022; Ržišnik, 2021; Shen et al., 2019).  Dickeya fangzhongdai kills the perennial herbaceous plant Pinellia ternata (crowdipper), which is grown for its tuber (Wang et al., 2021). It also causes banana peduncle rot (Yang et al., 2021), which would be expected to prevent fruit set.",
+    "reviewer": "SP: I'm thinking if the rot of the peduncle in banana can be added here...if that rots I assume there would not be banana production? Also canker and diebakcs\nRDN: I added banana here\nLEQ: be consistent with common name throughout- banxia here vs. crowdipper elsewhere\nRDN: Changed it here to go along with the common name in Plants database"
+   }
+  },
+  {
+   "id": "D9c",
+   "row": 16,
+   "preId": "c",
+   "section": "Pest Damage",
+   "text": "c) Reduced growth/vigor?",
+   "options": [
+    {
+     "code": "a",
+     "label": "If the organism commonly causes this type of damage"
+    },
+    {
+     "code": "b",
+     "label": "If the organism occasionally causes this type of damage"
+    },
+    {
+     "code": "c",
+     "label": "There is no evidence that the organism causes this type of damage"
+    },
+    {
+     "code": "?",
+     "label": "Unknown, conflicting information, or reason to believe damage could occur but direct evidence is lacking"
+    }
+   ],
+   "guidance": "Causes a reduction in the growth or vigor of the plant, but does not necessarily lead to a reduction in the yield. Answer 'a' here if seed vigor is reduced and seed is the primary marketable part; answer 'b' if the seed is not the primary product.",
+   "parent": {
+    "text": "Does the damage caused by the organism result in the following types of damage? Answer:",
+    "guidance": "If a vector (e.g., nematodes), also include info from the vectored pathogen."
+   },
+   "cleared": {
+    "answer": "c",
+    "uncertainty": "negl",
+    "altI": "b",
+    "altII": "b",
+    "evidence": "We could find no evidence of reduced growth/vigor beyond the damage already reported in D9a and D9b.",
+    "reviewer": "SP: can dieback and canker be considered a case of reduced vigor? Also in the mango paper\nRDN: I don't think that counts as reduced vigor. It would probably lead to reduced plant productivity if it didn't cause tree death, but I think there's already enough evidence under the plant productivity question."
+   }
+  },
+  {
+   "id": "D9d",
+   "row": 17,
+   "preId": "e",
+   "section": "Pest Damage",
+   "text": "d) Yield losses due to visible damage to the commercial portion(s) of a host plant.",
+   "options": [
+    {
+     "code": "a",
+     "label": "If the organism commonly causes this type of damage"
+    },
+    {
+     "code": "b",
+     "label": "If the organism occasionally causes this type of damage"
+    },
+    {
+     "code": "c",
+     "label": "There is no evidence that the organism causes this type of damage"
+    },
+    {
+     "code": "?",
+     "label": "Unknown, conflicting information, or reason to believe damage could occur but direct evidence is lacking"
+    }
+   ],
+   "guidance": "The organism causes visible damage severe enough to impact the marketability of the commodity or reduce its value.  This type of damage does not necessarily result in a reduction of plant vitality by itself. Examples of this type of damage include blemishes on fruit, stained cotton lint, blotches on leaves, galls on stems, etc.",
+   "parent": {
+    "text": "Does the damage caused by the organism result in the following types of damage? Answer:",
+    "guidance": "If a vector (e.g., nematodes), also include info from the vectored pathogen."
+   },
+   "cleared": {
+    "answer": "a",
+    "uncertainty": "mod",
+    "altI": "b",
+    "altII": "b",
+    "evidence": "Dickeya fangzhongdai commonly causes yield losses due to visible damage. It commonly causes rot of onion bulbs (Ma et al., 2020), jackfruit fruits (Jaffar et al., 2018), and taro tubers (Huang et al., 2021). Potato tuber rot due to D. fangzhongdai has also been reported (van der Wolf et al., 2022). Uncertainty is increased because the extent of yield loss is not clearly reported.",
+    "reviewer": ""
+   }
+  },
+  {
+   "id": "D9e",
+   "row": 18,
+   "preId": "N16",
+   "section": "Pest Damage",
+   "text": "e) Yield losses due to changes in the internal properties (nature) of a plant product?",
+   "options": [
+    {
+     "code": "a",
+     "label": "If the organism commonly causes this type of damage"
+    },
+    {
+     "code": "b",
+     "label": "If the organism occasionally causes this type of damage"
+    },
+    {
+     "code": "c",
+     "label": "There is no evidence that the organism causes this type of damage"
+    },
+    {
+     "code": "?",
+     "label": "Unknown, conflicting information, or reason to believe damage could occur but direct evidence is lacking"
+    }
+   ],
+   "guidance": "The organism directly or indirectly changes the nature of the commercial portion(s) of a host plant. This type of damage is not generally visible to the naked eye and does not, in and of itself, result in a reduction of plant vitality, but does typically result in a reduction in quality and/or marketability of the commodity. Examples include changes in the taste of fruit (e.g., causing it to sour), reduction in wood quality (other than visible damage), reduction of gluten in wheat, reduction in oil quality, shriveled embryo in perfectly looking seed, seed sterility. Infected plant products will otherwise look normal.",
+   "parent": {
+    "text": "Does the damage caused by the organism result in the following types of damage? Answer:",
+    "guidance": "If a vector (e.g., nematodes), also include info from the vectored pathogen."
+   },
+   "cleared": {
+    "answer": "c",
+    "uncertainty": "negl",
+    "altI": "b",
+    "altII": "b",
+    "evidence": "We could find no evidence of yield losses due to changes in internal properties.",
+    "reviewer": "SP: I wonder if this could be used here: they also had internal rot that was also found in root tubers with no external symptom (Huang 2021)\nRDN: I think this would instead count as visible damage because it is visible when you cut open the tuber, unlike if it caused changes to the taste. I therefore added potato internal rot to the previous question."
+   }
+  },
+  {
+   "id": "RM1",
+   "row": 21,
+   "preId": "dp3",
+   "section": "Research and Management",
+   "text": "What type of management programs are in place in areas where this pathogen occurs?",
+   "options": [
+    {
+     "code": "a",
+     "label": "Highly managed programs specifically for this pest"
+    },
+    {
+     "code": "b",
+     "label": "often controlled and monitored for, but management program not necessarily targeted specifically for this pathogen"
+    },
+    {
+     "code": "c",
+     "label": "rarely controlled"
+    },
+    {
+     "code": "d",
+     "label": "no management programs are in place for this pathogen because pathogen is not economically important"
+    },
+    {
+     "code": "e",
+     "label": "pest cannot be controlled (at least not in a cost-effective manner)"
+    },
+    {
+     "code": "?",
+     "label": "unknown"
+    }
+   ],
+   "guidance": "Management programs inconsistently applied, answer '?'. Includes rogueing, certified seed, clean stock programs, and scouting.",
+   "parent": null,
+   "cleared": {
+    "answer": "e",
+    "uncertainty": "high",
+    "altI": "b",
+    "altII": "b",
+    "evidence": "‘e’ has been chosen as the primary answer because Tian et al. (2020) reports that there are no effective management strategies for bleeding canker of pear caused by D. fangzhongdai because there is a long latent period in pear trees, and infected trees are symptomless until late stages. \n\nWe could find no evidence of effective control strategies for Aglaonema sp., onion, jackfruit, banana, or potato. Additionally, Nguyen et al. (2022) reports that no effective soft rot control strategies are available for orchid producers in Vietnam.\n\nUncertainty is high and ‘b’ has been chosen as the alternate answer due to conflicting reports about availability of control methods. Chi et al. (2022) reports that some orchid growers reduce the amount of water sprayed on the plants and they apply antibiotics to reduce the incidence of soft rot, which can be caused by multiple pathogens. Nguyen et al. (2022) reports that streptomycin strongly inhibits D. fangzhongdai and can control disease in orchids. The extent to which streptomycin is currently being used in orchid production for D. fangzhongdai is unclear. Zhang et al. (2024) recommends planting clean taro tubers, reducing injuries to plants, and preventing cross-contamination to reduce the spread of D. fangzhongdai and other pathogens such as Pectobacterium spp. The extent to which D. fangzhongdai can be controlled using these cultural methods is unclear.",
+    "reviewer": "SP: I agree with you, I think there is also not a good answer for this question, I would  add the Subhashini paper\nRDN: The Subhashini paper is studying possible future biocontrol methods, but I can't find anything where it mentions what's currently used to control D. fangzhongdai."
+   }
+  },
+  {
+   "id": "RM2",
+   "row": 22,
+   "preId": "N15",
+   "section": "Research and Management",
+   "text": "Are there current or past eradication programs for this pathogen in any of the areas where it has been introduced?",
+   "options": [
+    {
+     "code": "yes",
+     "label": ""
+    },
+    {
+     "code": "no",
+     "label": ""
+    },
+    {
+     "code": "na",
+     "label": ""
+    },
+    {
+     "code": "?",
+     "label": ""
+    }
+   ],
+   "guidance": "Use information from ongoing, historical, successful, or unsuccessful official control programs. Do NOT use regulatory incidents. Absence of evidence - answer 'no'. Pathogen is endemic to country, but official control program in part of country - answer '?'.",
+   "parent": null,
+   "cleared": {
+    "answer": "no",
+    "uncertainty": "negl",
+    "altI": null,
+    "altII": null,
+    "evidence": "We could find no evidence of an eradication program for D. fangzhongdai.",
+    "reviewer": ""
+   }
+  },
+  {
+   "id": "RM3",
+   "row": 23,
+   "preId": "N10",
+   "section": "Research and Management",
+   "text": "Is there a datasheet in CABI for this species?",
+   "options": [
+    {
+     "code": "a",
+     "label": "Yes, FULL datasheet"
+    },
+    {
+     "code": "b",
+     "label": "Yes, BASIC datasheet"
+    },
+    {
+     "code": "c",
+     "label": "No datasheet"
+    }
+   ],
+   "guidance": "Datasheet from any CABI site. Note if datasheet is for synonym or complex (e.g., vector & pathogen). Family- or genus- level datasheet - answer 'c'. Include datasheet link in evidence.",
+   "parent": null,
+   "cleared": {
+    "answer": "b",
+    "uncertainty": "negl",
+    "altI": null,
+    "altII": null,
+    "evidence": "There is a basic CABI datasheet for D. fangzhongdai available at:\nhttps://www.cabidigitallibrary.org/doi/abs/10.1079/cabicompendium.122019",
+    "reviewer": ""
+   }
+  },
+  {
+   "id": "RM4",
+   "row": 24,
+   "preId": "N12",
+   "section": "Research and Management",
+   "text": "Do any of the following apply to this organism: --Regional monitoring or area-wide control programs are often used to control/monitor for the pathogen (e.g. forecasting models developed for the specific pathogen) -- New production techniques and exclusion methods have been developed and implemented specifically as a result of the pathogen (e.g. clean stock programs, new crop rotation) -- Effective management of the pathogen generally requires multiple methods and costly (in terms of money or time) integrated pest management (IPM) systems specifically designed with this organism in mind. -- Extensive research/development of controls mechanisms including resistant host material, biological control programs, and GMO hosts developed or extensively researched for this specific pathogen",
+   "options": [
+    {
+     "code": "yes",
+     "label": "One or more of the programs listed above are currently in place for controlling this specific organism, or have been in place in the past."
+    },
+    {
+     "code": "no",
+     "label": "No evidence of such programs being used for this specific organism."
+    },
+    {
+     "code": "?",
+     "label": "Conflicting information; some research has been conducted on the control programs above but not enough to be described as \"extensive\""
+    }
+   ],
+   "guidance": "Consider current and past programs.",
+   "parent": null,
+   "cleared": {
+    "answer": "no",
+    "uncertainty": "high",
+    "altI": null,
+    "altII": null,
+    "evidence": "We could find no clear evidence of extensive research on control of D. fangzhongdai. Uncertainty is increased because there is some research on control, though it may not be considered extensive. For example, Nguyen et al. (2022) has tested various compounds for the control of D. fangzhongdai, including cuprous oxide, Cu-bismerthiazol, fosetyl aluminum, Bacillus subtilis, erythromycin, kanamycin, kasugamycin, and streptomycin. This pathogen was also recently described in 2016, so there may have not been enough time for extensive research on control and management techniques to have occurred.",
+    "reviewer": ""
+   }
+  },
+  {
+   "id": "US1",
+   "row": 27,
+   "preId": "new",
+   "section": "Impact of Current US Conditions",
+   "text": "Is there a similar or closely related species in the United States that occupies the same ecological niche as this organism?",
+   "options": [
+    {
+     "code": "yes",
+     "label": ""
+    },
+    {
+     "code": "no",
+     "label": ""
+    },
+    {
+     "code": "?",
+     "label": ""
+    }
+   ],
+   "guidance": "Must have: same hosts, same general type and degree of damage, similar geographic/climatic requirements, and similar management.",
+   "parent": null,
+   "cleared": {
+    "answer": "no",
+    "uncertainty": "high",
+    "altI": null,
+    "altII": null,
+    "evidence": "We could find no clear evidence of a pathogen in the United States that occupies the same ecological niche. Uncertainty is increased because D. fangzhongdai and Erwinia amylovora, causal agent of fire blight, cause similar symptoms on pear trees (Tian et al., 2020), and E. amylovora is common and widespread in the United States (Johnson, 2000). However, D. fangzhongdai and E. amylovora are not known to otherwise have the same hosts. Erwinia amylovora infects numerous hosts, including Malus spp., Pyrus spp., Cotoneaster spp., Crataegus spp., Cydonia oblonga, Eriobotrya japonica (loquat), Prunus spp., and Pyracantha (firethorn) (Momol and Aldwinckle, 2000). \n\nAdditionally, both D. dianthicola and D. fangzhongdai cause potato tuber rot (Curland et al., 2021; van der Wolf et al., 2022). However, D. dianthicola and D. fangzhongdai are not otherwise known to have the same hosts. Dickeya dianthicola also infects Begonia bertinii, Chrysanthemum × morifolium (florist's daisy), Cichorium intybus (chicory), Dahlia spp., Dianthus caryophyllus (carnation), Kalanchoe spp., Hyacinthus orientalis, and Sedum spp. (stonecrop) (Parkinson et al., 2015). Dickeya fangzhongdai infects pear, Aglaonema sp., onion, jackfruit, taro, banana, potato, and various orchids (Balamurgan et al., 2020; Chen et al., 2019; Chi et al., 2022; Huang et al., 2021; Jaffar et al., 2018; Ma et al., 2020; Shen et al., 2019; Tian et al., 2020; Toaza et al., 2025; van der Wolf et al., 2022).\n\nIn the United States, control measures for E. amylovora infecting pear trees include pruning and destroying diseased tissue and applying copper, lime sulfur, antibiotics (e.g., streptomycin, kasumin, and oxytetracycline) and biocontrol sprays (e.g., Bacillus subtilis and Aureobasidium pullulans) (DuPont et al., 2024; DuPont et al., 2023; Elkins et al., 2012; Johnson et al., 2022; Sundin, 2019). Nguyen et al. (2022) reports that streptomycin strongly inhibits D. fangzhongdai and can control disease in orchids, and copper is less effective but slows the disease progress in orchids. However, Tian et al. (2020) reports that because there is a long latent period in pear trees, and infected trees are symptomless until late stages, there are no effective management strategies for bleeding canker of pear caused by D. fangzhongdai. It is unclear if streptomycin sprays could control D. fangzhongdai if there were better forecasting or early detection methods to know when plants are at risk. \n\nUncertainty is increased because of the shared pear host between D. fangzhongdai and E. amylovora, and because of the possibility that streptomycin could control both. Additionally, D. dianthicola is controlled in the United States primarily by avoidance of contamination and seed potato certification programs, which has been partially successful (Czajkowski et al., 2011). It may be expected that the same methods would be used to control D. fangzhongdai in potato.",
+    "reviewer": "SP: maybe look at this paper too for other species, maybe D.dadanthii, but overall i think you gathered all the info. \"Species of Dickeya and Pectobacterium Isolated during an Outbreak of Blackleg and Soft Rot of Potato in Northeastern and North Central United States\"\nRDN: Added"
+   }
+  },
+  {
+   "id": "US2",
+   "row": 28,
+   "preId": "m1",
+   "section": "Impact of Current US Conditions",
+   "text": "Tools known to be effective at controlling the pest:",
+   "options": [
+    {
+     "code": "a",
+     "label": "are available and widely used on potential host crops in the United States."
+    },
+    {
+     "code": "b",
+     "label": "are available for potential host crops in the United States but not widely used."
+    },
+    {
+     "code": "c",
+     "label": "exist but are currently unavailable for immediate use on host crops in the United States, but may be available in the future."
+    },
+    {
+     "code": "d",
+     "label": "exist but will not be available for use in the United States."
+    },
+    {
+     "code": "e",
+     "label": "do not exist."
+    },
+    {
+     "code": "?",
+     "label": ""
+    }
+   ],
+   "guidance": "Effective control = commonly suppress populations below economic threshold, including both chemical and non-chemical methods. Rogueing, clean stock programs, and permanently switching crops are not controls. Pesticides labeled for main host but not specifically for pest: answer [a] if often used to control other pests, answer [b] if not commonly applied.",
+   "parent": null,
+   "cleared": {
+    "answer": "e",
+    "uncertainty": "mod",
+    "altI": "a",
+    "altII": "a",
+    "evidence": "Tools known to be effective for D. fangzhongdai generally do not exist. Tian et al. (2020) reports that because there is a long latent period in pear trees, and infected trees are symptomless until late stages, there are no effective management strategies for bleeding canker of pear caused by D. fangzhongdai. \n\nWe could find no evidence of effective control strategies for Aglaonema sp., onion, jackfruit, banana, or potato. Additionally, Nguyen et al. (2022) reports that no effective soft rot control strategies are available for orchid producers in Vietnam.\n\n'a' is chosen as the alternate answer because Nguyen et al. (2022) reports that streptomycin strongly inhibits D. fangzhongdai and is known to control disease in orchids. Streptomycin is recommended for use on orchids to control Erwinia spp. in the United States (Orchid-Tree, 2020; U.S. EPA, 2018). It is unclear if streptomycin would be more effective at controlling D. fangzhongdai on pear trees if infection were recognized and treated earlier. Streptomycin is commonly used to control fire blight on pear trees caused by Erwinia amylovora (Sundin, 2019).",
+    "reviewer": "SP: I think I agree with you and with the uncertainty considering also the answer in RM1, but I'm also a bit conflicted\n\nLEQ: I'm not sure [a] is the most appropriate main answer when your answer to RM1 is that there are no effective controls.  If the available controls truly are not effective, then go with [e] as the main answer here, especially given the lack of known effective controls for hosts other than pear/orchids. I think your evidence about streptomycin on orchids justifies [a] as an alternate.\n\nRDN: It seems like it could maybe be controlled in orchids, but there isn't good evidence for any of the other hosts, so yes, I suppose [e] should be the primary answer."
+   }
+  },
+  {
+   "id": "US3",
+   "row": 29,
+   "preId": null,
+   "section": "Impact of Current US Conditions",
+   "text": "Consider the current management and production practices of  hosts in the United States: If the organism becomes established in the United States:",
+   "options": [
+    {
+     "code": "a",
+     "label": "Current practices are likely to have little or no effect on the pest"
+    },
+    {
+     "code": "b",
+     "label": "It is likely current control practices would have some impact on the pest, but additional measures would likely be necessary in all hosts"
+    },
+    {
+     "code": "c",
+     "label": "It is likely that the organism would be effectively controlled and no additional measures would be needed in commercial hosts and production, but not the environment or in outbreak situations"
+    },
+    {
+     "code": "d1",
+     "label": "It is likely that the organism would be effectively controlled and no additional measures would be needed on minor hosts in the United States but not on major hosts"
+    },
+    {
+     "code": "d2",
+     "label": "It is likely that the organism would be effectively controlled and no additional measures would be needed on major hosts in the United States but not on minor hosts"
+    },
+    {
+     "code": "e",
+     "label": "It is likely the organism would be effectively controlled by practices currently in place; no additional measures are likely to be needed"
+    },
+    {
+     "code": "?",
+     "label": ""
+    }
+   ],
+   "guidance": "Effective control = commonly suppress populations below economic threshold. Rogueing, clean stock programs, and permanently switching crops are not controls.",
+   "parent": null,
+   "cleared": {
+    "answer": "b",
+    "uncertainty": "negl",
+    "altI": "a",
+    "altII": "c",
+    "evidence": "If D. fangzhongdai becomes established in the United States, it is likely that current control practices would have some impact on D. fangzhongdai, but additional measures would be needed in all hosts.\n\nNguyen et al. (2022) reports that streptomycin strongly inhibits D. fangzhongdai and is known to control disease in orchids. Streptomycin is recommended to control Erwinia spp. on orchids in the United States (Orchid-Tree, 2020; U.S. EPA, 2018). While Dickeya spp. are closely related to Erwinia spp. (Adeolu et al., 2016), streptomycin is not currently labeled for control of Dickeya spp. in orchids. Nevertheless, it is unclear if infections by D. fangzhongdai may be mistaken for those by Erwinia spp., in which case current practices could help control D. fangzhongdai infections. Furthermore, if D. fangzhongdai co-occurs with Erwinia spp., existing controls for Erwinia spp. could help control D. fangzhongdai as well. Therefore, it is likely that existing practices would partially control D. fangzhongdai infections in orchids, but additional measures such as updating the streptomycin label to include D. fangzhongdai would be needed.\n\nTian et al. (2020) reports that because there is a long latent period for D. fangzhongdai in pear trees, and infected trees are symptomless until late stages, there are no effective management strategies for bleeding canker of pear caused by D. fangzhongdai. Streptomycin is currently used to control fire blight caused by Erwinia amylovora (Sundin, 2019; U.S. EPA, 2018), and given that streptomycin can be effective for D. fangzhongdai in orchids (Nguyen 2022), it is unclear if existing sprays for E. amylovora would provide some control for D. fangzhongdai. Additional measures such as updating the agricultural streptomycin label to include D. fangzhongdai and developing forecasting or early detection methods would be needed.  We could find no evidence of effective control strategies for Aglaonema sp., onion, jackfruit, banana, or potato. \n\nIn other hosts such as taro, cultural controls such as reducing injuries to plants and preventing cross-contamination to reduce the spread of pathogens may have some impact. These cultural controls are recommended for control of D. fangzhongdai (Zhang et al., 2024). Additional measures will need to be developed to fully control this pathogen.",
+    "reviewer": "LEQ: I agree with your choices- Suggestion to mention that effective controls aren't known for some of its other hosts to further support an alternate choice of [a].\nRDN: Added"
+   }
+  }
+ ],
+ "summary": {
+  "pest": {
+   "scientificName": "Dickeya fangzhongdai Tian, Zhao, Yuan, Yi, Fan, Xu, et al., 2016",
+   "taxonomy": "Enterobacteriales: Pectobacteriaceae",
+   "commonNames": null,
+   "synonyms": null
+  },
+  "considerations": [
+   {
+    "id": "C1",
+    "text": "Has the pest been introduced outside of its native range?",
+    "guidance": "If the pest has not spread from its native range, include a description of the damage.",
+    "answer": "yes",
+    "evidence": "Dickeya fangzhongdai has been reported from Asia, Europe, South America and is thought to be spreading in Asia and other continents (Alič et al., 2024). It occurs in disparate geographic areas, including China (Tian et al., 2016), Ecuador (Toaza et al., 2025), India (Balamurgan et al., 2020), Italy (Sabri et al., 2025), Malaysia (Alič et al., 2018), the Netherlands (van der Wolf et al., 2022), Saint Lucia (Alič et al., 2018), Scotland (Alič et al., 2018), Slovenia (Alič et al., 2018), South Korea (Choi et al., 2021), Taiwan (Tsai et al., 2019), and Vietnam (Nguyen et al., 2022). It has also been detected in Canada (Zhou et al., 2021), and in the United States it has been detected from Hawaii, New York, and California (CDFA, 2020; DeLude et al., 2022; Ma et al., 2020)."
+   },
+   {
+    "id": "C2",
+    "text": "Has the pest been reported in the United States?",
+    "guidance": "Provide information on the date of introduction, current distribution, and whether or not the pest is established.",
+    "answer": "yes",
+    "evidence": "Dickeya fangzhongdai has been reported causing an outbreak of onion soft rot in New York in 2014 (Ma et al., 2020). It was detected causing soft rot of Phalaenopsis sp. orchids in a commercial greenhouse in California, in plants that were originally imported from Taiwan (CDFA, 2020). It was also isolated from taro in Hawaii (DeLude et al., 2022). Dickeya fangzhongdai has a quarantine status for the United States mainland, Hawaii, and Puerto Rico (USDA-APHIS, 2024)."
+   },
+   {
+    "id": "C3",
+    "text": "Is the pest considered a Program Pest in the United States?",
+    "guidance": "https://www.aphis.usda.gov/aphis/ourfocus/planthealth/plant-pest-and-disease-programs/pests-and-diseases",
+    "answer": "no",
+    "evidence": "Dickeya fangzhongdai is not considered a Program Pest in the United States."
+   },
+   {
+    "id": "C4",
+    "text": "Can this species be considered as a complex of species that should be prioritized together?",
+    "guidance": "Species in complex should have same survey, identification, and mitigation methods. Species causing most impacts in complex should not be present in the United States.",
+    "answer": "no",
+    "evidence": "We could find no evidence that D. fangzhongdai should be considered part of a complex of species to be prioritized together."
+   },
+   {
+    "id": "C5",
+    "text": "Once assessment has been completed, are the results consistent with the information gleaned from the literature?",
+    "guidance": "Note that a lack of information can be indicative of low impact, as negative information is rarely reported, especially for well-studied taxa.",
+    "answer": "yes",
+    "evidence": "Dickeya fangzhongdai is predicted to be moderate-high, which is consistent with information gleaned from the literature. Dickeya fangzhongdai is described as aggressive, destructive, serious, and devastating, and it is responsible for significant economic losses in commercial orchid growing facilities. Slightly mitigating its predicted impact, we could find no quantitative data on yield losses and information on management is limited."
+   }
+  ],
+  "pestSummary": [
+   {
+    "num": "1",
+    "text": "a) Describe the host range of the species.",
+    "options": [],
+    "guidance": "Emphasize primary hosts. Note other special host information (e.g., requires two hosts to complete lifecycle).",
+    "answer": null,
+    "uncertainty": null,
+    "evidence": "Dickeya fangzhongdai infects Aglaonema sp. (Chen et al., 2019), Allium cepa (onion) (Ma et al., 2020), Artocarpus heterophyllus (jackfruit) (Jaffar et al., 2018), Belamcanda chinensis (blackberry lily) (Yang et al., 2023), Colocasia esculenta (taro) (Huang et al., 2021), Dendrobium anosmum (Chi et al., 2021), Dendrobium nobile (Balamurgan et al., 2020), Mangifera indica (mango) (Han et al., 2025), Musa acuminata (banana) (Toaza et al., 2025), Paphiopedilum concolor (Chi et al., 2021), Phalaenopsis amabilis (Chi et al., 2021), Phalaenopsis aphrodite (Shen et al., 2019), Pinellia ternata (banxia), Pyrus pyrifolia (Chinese pear) (Tian et al., 2020), and Solanum tuberosum (potato) (van der Wolf et al., 2022).\n\nAsymptomatic infection has been reported in Brassica oleracea var. botrytis (cauliflower) (Sabri et al., 2025).",
+    "reviewer": "SP: I think it is a very new report Han, Z., Zheng, H., Lin, Y., Xie, C., Wu, W., Miao, W., & Lin, C. (2025). First Report of Bacterial dieback of Mango Caused by Dickeya fangzhongdai in China. Plant Disease, (ja). \nSP: Should we add Belamcanda chinensis as well?\nRDN: Added"
+   },
+   {
+    "num": null,
+    "text": "b) Is this organism primarily a pest of environmental (non-commercial) hosts?",
+    "options": [],
+    "guidance": "Includes urban forests/parks. Can be found in managed settings, but if it is only in managed settings, answer ‘no’.",
+    "answer": "no",
+    "uncertainty": "negl",
+    "evidence": "Dickeya fangzhongdai has primarily been reported to infect cultivated hosts, such as Phalaenopsis spp. (Chi et al., 2022; Shen et al., 2019), Allium cepa (onion) (Ma et al., 2020), Pyrus pyrifolia (Chinese pear) (Tian et al., 2020), and Colocasia esculenta (taro) (Huang et al., 2021).",
+    "reviewer": ""
+   },
+   {
+    "num": "2",
+    "text": "Describe the impacts of the species.",
+    "options": [],
+    "guidance": "What symptoms does the species cause? What impacts does the species have on plants?",
+    "answer": null,
+    "uncertainty": null,
+    "evidence": "Dickeya fangzhongdai causes soft rot of leaves and death of orchid plants, including Dendrobium anosmum (Chi et al., 2022), Dendrobium nobile (Balamurgan et al., 2020), Paphiopedilum concolor (Chi et al., 2022), Phalaenopsis amabilis (Chi et al., 2022), and Phalaenopsis aphrodite (Shen et al., 2019). It also causes Allium cepa (onion) bulb soft rot and plant death (Ma et al., 2020), Musa sp. (banana) pseudostem rot (Toaza et al., 2025), Pyrus pyrifolia (pear) cankers, dieback, and death (Tian et al., 2020), Mangifera indica (mango) branch dieback and necrotic lesions on stems, buds, and petioles (Han et al., 2025), and Artocarpus heterophyllus (jackfruit) fruit rot (Jaffar et al., 2018).",
+    "reviewer": "SP: add mango\nRDN: Added"
+   },
+   {
+    "num": "3",
+    "text": "Describe any other impacts this species may have.",
+    "options": [],
+    "guidance": "Consider human/animal health impacts, social impacts, threatened or endangered species impacts, vector relationships, and other similar information.",
+    "answer": null,
+    "uncertainty": null,
+    "evidence": "",
+    "reviewer": ""
+   },
+   {
+    "num": "4",
+    "text": "Describe the current distribution of the organism.",
+    "options": [],
+    "guidance": "Include the native area of the pest and describe the general distribution of the species in the world. It is not necessary to list every single country if it is widely distributed, but specific notes (e.g., widely distributed in eastern Europe) may be helpful. Specify if it is a greenhouse pest.",
+    "answer": null,
+    "uncertainty": null,
+    "evidence": "Dickeya fangzhongdai has been reported from China (Tian et al., 2016), Ecuador (Toaza et al., 2025), India (Balamurgan et al., 2020), Italy (Sabri et al., 2025), Malaysia (Alič et al., 2018), Netherlands (van der Wolf et al., 2022), Saint Lucia (Alič et al., 2018), Scotland (Alič et al., 2018), Slovenia (Alič et al., 2018), South Korea (Choi et al., 2021), Taiwan (Tsai et al., 2019), and Vietnam (Nguyen et al., 2022). It has also been detected in Canada (Zhou et al., 2021), and in the United States it has been detected from Hawaii, New York, and California (CDFA, 2020; DeLude et al., 2022; Ma et al., 2020). It is a pathogen of greenhouse/indoor production facilities as well.\n\nAsia:\nChina (Tian et al., 2016)\nIndia (Balamurgan et al., 2020)\nMalaysia (Alič et al., 2018)\nSouth Korea (Choi et al., 2021)\nTaiwan (Tsai et al., 2019)\nVietnam (Nguyen et al., 2022)\n\nCaribbean:\nSaint Lucia (Alič et al., 2018)\n\nEurope:\nItaly (Sabri et al., 2025)\nNetherlands (van der Wolf et al., 2022)\nScotland (Alič et al., 2018)\nSlovenia (Alič et al., 2018)\n\nNorth America:\nCanada (Zhou et al., 2021) (Detected)\nUnited States (Hawaii, New York, and California) (CDFA, 2020; DeLude et al., 2022; Ma et al., 2020) (Detected)\n\nSouth America:\nEcuador (Toaza et al., 2025)",
+    "reviewer": ""
+   }
+  ],
+  "zones": [
+   {
+    "num": null,
+    "text": "a) Zone 1 (below -50F or below -45.6C)",
+    "options": [],
+    "guidance": "",
+    "answer": "no",
+    "uncertainty": "negl",
+    "evidence": "We could find no evidence that D. fangzhongdai occurs in this plant hardiness zone.",
+    "reviewer": ""
+   },
+   {
+    "num": null,
+    "text": "b) Zone 2 (-50 to -40F, or -45.6 to -40.0C)",
+    "options": [],
+    "guidance": "",
+    "answer": "no",
+    "uncertainty": "negl",
+    "evidence": "We could find no evidence that D. fangzhongdai occurs in this plant hardiness zone.",
+    "reviewer": ""
+   },
+   {
+    "num": null,
+    "text": "c) Zone 3 (-40 to -30F, or -40.0 to -34.4C)",
+    "options": [],
+    "guidance": "",
+    "answer": "no",
+    "uncertainty": "negl",
+    "evidence": "We could find no evidence that D. fangzhongdai occurs in this plant hardiness zone.",
+    "reviewer": ""
+   },
+   {
+    "num": null,
+    "text": "d) Zone 4 (-30 to -20F, or -34.4 to -28.9C)",
+    "options": [],
+    "guidance": "",
+    "answer": "no",
+    "uncertainty": "negl",
+    "evidence": "We could find no evidence that D. fangzhongdai occurs in this plant hardiness zone.",
+    "reviewer": ""
+   },
+   {
+    "num": null,
+    "text": "e) Zone 5 (-20 to -10F, or -28.9 to -23.3C)",
+    "options": [],
+    "guidance": "",
+    "answer": "no",
+    "uncertainty": "low",
+    "evidence": "We could find no evidence that D. fangzhongdai occurs in this plant hardiness zone.",
+    "reviewer": ""
+   },
+   {
+    "num": null,
+    "text": "f) Zone 6 (-10F to 0F, or -23.3 to -17.8C)",
+    "options": [],
+    "guidance": "",
+    "answer": "yes",
+    "uncertainty": "negl",
+    "evidence": "Using maps from Takeuchi et al. (2018) and reports from China (Korla, Xinjiang, zone 6) (Tian et al., 2020) and Slovenia (primarily zones 6-8) (Alič et al., 2024), D. fangzhongdai occurs in plant hardiness zone 6.",
+    "reviewer": ""
+   },
+   {
+    "num": null,
+    "text": "g) Zone 7 (0 to 10F, or -17.8 to -12.2C)",
+    "options": [],
+    "guidance": "",
+    "answer": "yes",
+    "uncertainty": "mod",
+    "evidence": "Using maps from Takeuchi et al. (2018) and reports from China (Shandong province, zones 7-8) (Chen et al., 2020) and Slovenia (primarily zones 6-8) (Alič et al., 2024), D. fangzhongdai occurs in plant hardiness zone 7. Uncertainty is increased because these areas correspond to multiple plant hardiness zones.",
+    "reviewer": ""
+   },
+   {
+    "num": null,
+    "text": "h) Zone 8 (10 to 20F, or -12.2 to -6.7C)",
+    "options": [],
+    "guidance": "",
+    "answer": "yes",
+    "uncertainty": "mod",
+    "evidence": "Using maps from Takeuchi et al. (2018) and reports from the Netherlands (Noordoostpolder, zone 8) (van der Wolf et al., 2022), China (Anhui province, zones 8-9; Shandong province, zones 7-8; Zhejiang province, zones 8-10; Huanggang city, Hubei province, zones 8-9; Yichang, Hubei province, zones 8-9; Enshi, Hubei province, zones 8-9) (Chen et al., 2020; Sun et al., 2019; Yang et al., 2023), and Scotland (zones 8-10) (Alič et al., 2024), D. fangzhongdai occurs in plant hardiness zone 8. Uncertainty is increased because these areas correspond to multiple plant hardiness zones.",
+    "reviewer": ""
+   },
+   {
+    "num": null,
+    "text": "i) Zone 9 (20 to 30F, or -6.7 to -1.1C)",
+    "options": [],
+    "guidance": "",
+    "answer": "yes",
+    "uncertainty": "negl",
+    "evidence": "Using maps from Takeuchi et al. (2018) and reports from China (Renhua County, Guangdong Province, zone 9; Wujiang District, Guangdong Province, zone 9; Ruyuan County, Guangdong Province, zone 9; Lechang city, Guangdong Province, zone 9; Zhugentan Town, Qianjiang City, zone 9) (Wang et al., 2021; Zhang et al., 2024), the Netherlands (Noord-Holland, zone 9) (van der Wolf et al., 2022), South Korea (Naju, Jeonnam Province, zone 9) (Choi et al., 2021), D. fangzhongdai occurs in plant hardiness zone 9.",
+    "reviewer": ""
+   },
+   {
+    "num": null,
+    "text": "j) Zone 10 (30 to 40F, or -1.1 to 4.4C)",
+    "options": [],
+    "guidance": "",
+    "answer": "yes",
+    "uncertainty": "negl",
+    "evidence": "Using maps from Takeuchi et al. (2018) and reports from Vietnam (Lao Cai, zone 10; Son La, zone 10; Yen Bai, zones 10-11; Lang Son, zones 10-11) (Chi et al., 2022) and China (Zhejiang province, zones 8-10; Huadu District, Guangdong Province, zone 10; Guigang city, Guangxi province, zone 10; Foshan city, Guangdong Province, zone 10) (Chen et al., 2020; Shen et al., 2019; Yang et al., 2021; Zhang et al., 2024), D. fangzhongdai occurs in plant hardiness zone 10.",
+    "reviewer": ""
+   },
+   {
+    "num": null,
+    "text": "k) Zone 11 (40 to 50F, or 4.4 to 10C)",
+    "options": [],
+    "guidance": "",
+    "answer": "yes",
+    "uncertainty": "negl",
+    "evidence": "Using maps from Takeuchi et al. (2018) and reports from Taiwan (Sanshing Township, Yilan County, zone 11) (Tsai et al., 2019), India (Kotagiri, Nilgiris district of Tamil Nadu, zone 11) (Balamurgan et al., 2020) and Vietnam (Thai Nguyen, primarily zone 11; Hanoi, primarily zone 11; Gia Lai, zones 11-12) (Chi et al., 2022), D. fangzhongdai occurs in plant hardiness zone 11.",
+    "reviewer": ""
+   },
+   {
+    "num": null,
+    "text": "l) Zone 12 (50 to 60F, or 10 to 15.6C)",
+    "options": [],
+    "guidance": "",
+    "answer": "yes",
+    "uncertainty": "negl",
+    "evidence": "Using maps from Takeuchi et al. (2018) and reports from Vietnam (Binh Phuoc, zone 12) (Chi et al., 2022) and Ecuador (Valencia, zone 12; Buena Fe, zone 12-13; Quang Nam, zones 10-13) (Nguyen et al., 2022; Toaza et al., 2025), D. fangzhongdai occurs in plant hardiness zone 12.",
+    "reviewer": ""
+   },
+   {
+    "num": null,
+    "text": "m) Zone 13 (60F to 70F, or 15.6 to 21.1C)",
+    "options": [],
+    "guidance": "",
+    "answer": "yes",
+    "uncertainty": "negl",
+    "evidence": "Using maps from Takeuchi et al. (2018) and reports from Sri Lanka (Gampaha District, zone 13) (Subhashini et al., 2024) and Ecuador (Quevedo, zone 13; Buena Fe, zones 12-13) (Toaza et al., 2025), D. fangzhongdai occurs in plant hardiness zone 13.",
+    "reviewer": ""
+   },
+   {
+    "num": null,
+    "text": "n) Zone 14 (above 70F, or above 21.1C)",
+    "options": [],
+    "guidance": "",
+    "answer": "yes",
+    "uncertainty": "negl",
+    "evidence": "Using maps from Takeuchi et al. (2018) and reports from St. Lucia (zone 14) (Alič et al., 2024) and Indonesia (PLTU Tanjung Jati B Jepara, Central Java, zone 14) (Elawati et al., 2023), D. fangzhongdai occurs in this plant hardiness zone.",
+    "reviewer": ""
+   }
+  ],
+  "endangered": [
+   {
+    "num": "6",
+    "text": "What is the endangered area of the species?",
+    "options": [],
+    "guidance": "Provide information regarding the endangered area(s) in the United States. Include information about specific states that are at risk for establishment due to climate and host availability.",
+    "answer": null,
+    "uncertainty": null,
+    "evidence": "The highest production areas in the United States with suitable climates for D. fangzhongdai include: California, Oregon, and Washington for pear production; Hawaii, Guam, Northern Mariana Islands, Puerto Rico, and Virgin Islands for banana production; northern Mariana Islands, Guam, and Hawaii for taro production; California, Washington, Oregon, Idaho, New Mexico, and New York for onion production; and Idaho, Washington, and Michigan for potato production (Ma et al., 2020; NASS, 2025; Vézina et al., 2020). Additionally, orchid production may be at risk in greenhouses throughout the United States.",
+    "reviewer": "LEQ: Puerto Rico for banana? I would mention NY being at risk for onion because it already had an outbreak.\nRDN: It wasn't included in the NASS data, but I found another source and added Puerto Rico.\nAdded New York for onion"
+   },
+   {
+    "num": "7",
+    "text": "Environmental considerations",
+    "options": [],
+    "guidance": "Include references for environmental parameters that would help develop maps of endangered area.",
+    "answer": null,
+    "uncertainty": null,
+    "evidence": "Dickeya fangzhongdai may be more aggressive in warmer climates, though it can survive in a wide range of temperatures (Chen et al., 2020).",
+    "reviewer": ""
+   }
+  ],
+  "introduction": {
+   "num": "9",
+   "text": "Relative to other exotic pests, the likelihood of introduction (entry + establishment) of this species is:",
+   "options": [
+    {
+     "code": "greatest",
+     "label": "Species is present in Canada, Mexico, or the Caribbean and capable of natural spread into the US."
+    },
+    {
+     "code": "elevated",
+     "label": "Species is readily spreading elsewhere in the world."
+    },
+    {
+     "code": "standard",
+     "label": "There is no evidence suggesting this species is more or less likely than any other to be introduced into the US."
+    },
+    {
+     "code": "reduced",
+     "label": "Species has not been introduced outside of its native range or evidence suggests introduction to North America is unlikely."
+    }
+   ],
+   "guidance": "Evidence for an answer other than [Standard] should be substantial. If there is evidence for both increasing and decreasing the relative likelihood of introduction, [Standard] should be selected.Specify if the pest is present in Canada, Mexico, or the Caribbean even if the pest is not capable of naturally spreading to the U.S. or is not readily spreading.If the relative LOI is an answer other than [Standard], include a statement in the Results paragraph of the summary document.",
+   "answer": "Elevated",
+   "uncertainty": null,
+   "evidence": "The likelihood of introduction of D. fangzhongdai is elevated. Dickeya fangzhongdai is thought to be spreading in Asia and other continents and has been reported from the Caribbean (St. Lucia) (Alič et al., 2019; Alič et al., 2024). It has been detected in Canada (Zhou et al., 2021), and in the United States it has been detected from Hawaii, New York, and California (CDFA, 2020; DeLude et al., 2022; Ma et al., 2020), though we could find no evidence it is established. Because we could find no evidence that it can naturally spread into the United States, that precludes its categorization as highest risk.",
+   "reviewer": "LEQ: And it's been detected in St. Lucia, correct? Add Caribbean here as well. \nRDN: Added"
+  },
+  "seed": {
+   "num": "10",
+   "text": "Is this species seed transmitted?",
+   "options": [
+    {
+     "code": "yes",
+     "label": ""
+    },
+    {
+     "code": "no",
+     "label": ""
+    },
+    {
+     "code": "?",
+     "label": ""
+    }
+   ],
+   "guidance": "If [Yes], add a statement regarding seed transmission to results paragraph in the summary document.",
+   "answer": "No",
+   "uncertainty": null,
+   "evidence": "We could find no evidence that D. fangzhongdai is seed transmitted. However, there is evidence for transmission in latently infected planting materials such as taro corms (Balamurgan et al., 2020; Zhang et al., 2024). Dickeya fangzhongdai has also been isolated from potato tubers, and thus may pose a threat to seed potato production (van der Wolf et al., 2022).",
+   "reviewer": "SP: I'm debating if metioning that it was isolated from potato is important here \"...D. fangzhongdai, they may pose a threat to seed potato production. In this study, for D. fangzhongdai, it was shown that under experimental conditions, it is highly virulent and can cause blackleg\" but there is no other info so I don't know! :) \nRDN: Added"
+  },
+  "admin": {
+   "analyst": "Roslyn Noar 6/5/2025; 6/25/25; 10/2/2025",
+   "reviewDates": "Sofia Pinzi 6/20/2025; Lauren E. Quevillon 8/5/2025; 10/7/2025. Reviewed and accepted by CBL for PPRA 8/5/26.",
+   "customerReview": "No comments received",
+   "clearanceDate": "2026-08-20 00:00:00",
+   "version": "5\nNote: Please do not change this version number. [Version numbers indicate updates to text/summaries. The model itself remains the same.]"
+  }
+ },
+ "references": [
+  "Adeolu, M., Alnajar, S., Naushad, S. and Gupta, R.S., 2016. Genome-based phylogeny and taxonomy of the ‘Enterobacteriales’: proposal for Enterobacterales ord. nov. divided into the families Enterobacteriaceae, Erwiniaceae fam. nov., Pectobacteriaceae fam. nov., Yersiniaceae fam. nov., Hafniaceae fam. nov., Morganellaceae fam. nov., and Budviciaceae fam. nov. International Journal of Systematic and Evolutionary Microbiology, 66: 5575-5599.",
+  "Alič, Š., Bačnik, K. and Dreo, T., 2024. Retrospective survey of Dickeya fangzhongdai using a novel validated real-time PCR assay. Frontiers in Microbiology, 14: 1249955.10.3389/fmicb.2023.1249955.",
+  "Alič, Š., Ban Gijsegem, F.V., Pédron, J., Ravnikar, M. and Dreo, T., 2018. Diversity within the novel Dickeya fangzhongdai sp., isolated from infected orchids, water, and pears. Plant Pathology, 67: 1612–1620.",
+  "Alič, Š., Pedron, J., Dreo, T. and Van Gijsegem, F., 2019. Genomic characterisation of the new Dickeya fangzhongdai species regrouping plant pathogens and environmental isolates. BMC Genomics, 20(34): 1-18.",
+  "Balamurgan, A., Kumar, A., Sakthivel, K., Ashajyothi, M., Sahu, K.P. and Karthikeyan, M., 2020. Characterization of Dickeya fangzhongdai causing bacterial soft rot disease on Dendrobium nobile in India. European Journal of Plant Pathology, 158: 773-780.",
+  "CDFA, 2020. California pest rating profile for Dickeya fangzhongdai, California Department of Food & Agriculture, California.",
+  "Chen, B., Tian, Y.L., Zhao, Y.Q., Wang, J.N., Xu, Z.G. and Li, X., 2020. Bleeding canker of pears caused by Dickeya fangzhongdai: Symptoms, etiology and biology. Journal of Integrative Agriculture, 19(4): 889-897.",
+  "Chen, B., Tian, Y.L., Zhao, Y.Q., Wang, Y.J., Chuan, J.C., Li, X. and Hu, B.S., 2019. Genomic characteristics of Dickeya fangzhongdai isolates from pear and the function of type IV pili in the chromosome. Journal of Integrative Agriculture, 18(0): 2-16.",
+  "Chi, N.M., Anh, D.T.K., Hung, T.X., Nhung, N.P., Bao, H.Q. and Toan, D.V., 2022. Soft rot disease caused by Dickeya fangzhongdai in epiphytic orchids in Vietnam. Canadian Journal of Plant Pathology, 44(3): 386-399.",
+  "Choi, E.D., Kim, Y., Lee, Y., Jeong, M.H., Ki, G.H. and Song, J.H., 2021. First report of bleeding canker of pear tree trunks caused by Dickeya fangzhongdai in Korea. Plant Disease, 105(8): 2238.",
+  "Curland, R.D., Mainello, A., Perry, K.L., Hao, J., Charkowski, A.O., Bull, C.T., McNally, R.R., Johnson, S.B., Rosenzweig, N., Secor, G.A., Larkin, R.P., Gugino, B.K. and Ishimaru, C.A., 2021. Species of Dickeya and Pectobacterium isolated during an outbreak of blackleg and soft rot of potato in Northeastern and North Central United States. Microorganisms, 9: 1733.",
+  "Czajkowski, R., Perombelon, M.C.M., van Veen, J.A. and Wolf, J.M.v.d., 2011. Control of blackleg and tuber soft rot of potato caused by Pectobacterium and Dickeya species: A review. Plant Pathology, 60(6): 999-1184.",
+  "DeLude, A., Wells, R., Boomal, S., Chuang, S.C., Urena, F. and Shipman, A., 2022. Loop-mediated isothermal amplification (LAMP) assay for specific and rapid detection of Dickeya fangzhongdai targeting a unique genomic region. Scientific Reports, 12: 19193.",
+  "DuPont, S.T., Cox, K., Johnson, K., Peter, K., Smith, T., Munir, M. and Baro, A., 2024. Evaluation of biopesticides for the control of Erwinia amylovora in apple and pear. Journal of Plant Pathology, 106: 889-901.",
+  "DuPont, S.T., Munir, M., Cox, K., Johnson, K., Peter, K. and Baro, A., 2023. Evaluation of pruning therapies in apple trees with fire blight. Journal of Plant Pathology, 105: 1695-1709.",
+  "Elawati, N.E., Lestari, C.R., Marco, M.A., Dewi, S.P. and Ramadan, B.S., 2023. Metagenomic analysis of microbial communities from coal waste. Journal of Biology & Biology Education, 15(3): 306-313.",
+  "Elkins, R.B., Gubler, W.D. and Adaskaveg, J.E., 2012. Fire Blight. University of California Agriculture and Natural Resources, Davis, CA. https://ipm.ucanr.edu/agriculture/pear/fire-blight/.",
+  "Han, Z.-Y., Zheng, H.-Y., Lin, Y.-Q., Xie, C.-P., Wu, W., Miao, W.-G. and Lin, C.-H., 2025. First report of bacterial dieback of mango caused by Dickeya fangzhongdai in China. Plant Disease, DOI: 10.1094/PDIS-03-25-0587-PDN.10.1094/PDIS-03-25-0587-PDN.",
+  "Huang, S., Chen, Z., Hu, M., Xue, Y., Liao, L. and Zhang, L., 2021. First report of bacterial soft rot disease on taro caused by Dickeya fangzhongdai in China. Plant Disease, 105(11): 3737.",
+  "Jaffar, N.S., Osman, M.S. and Koyube, M.N.K., 2018. New bacterial fruit rot disease of jackfruit caused by Dickeya fangzhongdai in Malaysia. Malaysian Journal of Microbiology, 15(4): 214-219.",
+  "Johnson, K.B., 2000. Fire blight of apple and pear, Plant Health Instructor. American Phyopathological Society, https://www.apsnet.org/edcenter/pdlessons/Pages/FireBlight.aspx.",
+  "Johnson, K.B., Temple, T.N., Achala, K.C. and Elkins, R.B., 2022. Refinement of nonantibiotic spray programs for fire blight control in organic pome fruit. Plant Disease, 106: 623-633.",
+  "Liu, X.T., Ma, C., Zhu, Y.M. and Zhou, E.X., 2025. First report of bacterial fruit rot of banana caused by Dickeya fangzhongdai in China. Plant Disease, DOI: 10.1094/PDIS-04-25-0745-PDN.",
+  "Ma, X., Bonasera, J.M., Asselin, J.E., Beer, S.V. and Swingle, B., 2020. First report of Dickeya fangzhongdai causing soft rot of onion in New York State. Plant Disease, 104(4): 1251.",
+  "Momol, M.T. and Aldwinckle, H.S., 2000. Genetic diversity and host range of Erwinia amylovora. In: J. Vanneste (Editor), Fire blight: The disease and its causative agent, Erwinia amylovora. CABI, Wallingford, UK, pp. 55-72.",
+  "NASS, 2025. Quick Stats. United States Department of Agriculture, National Agricultural Statistics Service, https://quickstats.nass.usda.gov/.",
+  "Nguyen, C.M., Dang, A.K.T., Tran, H.X., Nong, N.P., Hoang, B.Q., Dam Van, T., Nguyen, T.T.N., Pham, T.T.T., Dai-Nguyen, V. and Dell, B., 2022. Soft rot disease caused by Dickeya fangzhongdai in epiphytic orchids in Vietnam. Canadian Journal of Plant Pathology, 44(3): 386-399.",
+  "Orchid-Tree, 2020. Bacterial diseases: Bacterial soft & brown rot caused by Erwinia | Series 6. Orchid-Tree, https://www.orchid-tree.com/blogs/orchid-pests-and-diseases/bacterial-diseases-bacterial-soft-brown-rot-caused-by-erwinia-series-6.",
+  "Parkinson, N., Pritchard, L., Bryant, R., Toth, I. and Elphinstone, J., 2015. Epidemiology of Dickeya dianthicola and Dickeya solani in ornamental hosts and potato studied using variable number tandem repeat analysis. European Journal of Plant Pathology, 141: 63-70.",
+  "Ržišnik, J., 2021. The influence of temperature on interaction between Dickeya fangzhongdai and Podoviridae bacteriophage bf25/12. Master's Thesis, University of Ljubljana, Ljubljana, Slovenia, 64 pp.",
+  "Sabri, M., El Handi, K., Mektoubi, K., Trani, A., Cara, O. and Elbeaino, T., 2025. First detection of Dickeya fangzhongdai in Italy: Double-edged role from virulent on vegetables to potent VOC-mediated anti-Xylella fastidiosa activity. Frontiers in Microbiology, 16: 1655235.10.3389/fmicb.2025.1655235.",
+  "Shen, Y., Lv, W.G., Du, Y.H., Zhang, Y.X. and Li, H.P., 2019. First report of Dickeya fangzhongdai causing soft rot of Phalaenopsis aphrodite in China. Plant Disease, 103(10): 2665.",
+  "Subhashini, M.H.A.D., Nanayakkara, C.M., Senanayake, D.M.J.B., E., P.D.D. and T., A.I.R., 2024. Characterization of Dickeya fangzhongdai KPJ 1, the causative agent of soft rot of Aglaonema 'Maria' and its biological control. Tropical Agricultural Research & Extension, 27(4): 244-260.",
+  "Sun, M., Liu, H., Huang, J., Peng, J., Fei, F. and Zhang, Y., 2019. A loop-mediated isothermal amplification assay for rapid detection of Pectobacterium aroidearum that causes soft rot in konjac. International Journal of Molecular Sciences, 20(8): 1937.",
+  "Sundin, G., 2019. A primer for streptomycin, kasumin and oxytetracycline use for fire blight management. Michigan State University, East Lansing, Michigan. https://www.canr.msu.edu/news/three_antibiotics_available_for_fire_blight_management_during_bloom.",
+  "Takeuchi, Y., Fowler, G. and Joseph, A., 2018. SAFARIS: Global Plant Hardiness Zone Development. North Carolina State University, Center for Integrated Pest Management, United States Department of Agriculture, Animal and Plant Health Inspection Service, Plant Protection and Quarantine, Science and Technology, Plant Epidemiology and Risk Analysis Laboratory, Raleigh, NC, USA.",
+  "Tian, Y., Zhao, Y., Yuan, X., Yi, J., Fan, J. and Xu, Z., 2016. Dickeya fangzhongdai sp. nov., a plant-pathogenic bacterium isolated from pear trees (Pyrus pyrifolia). International Journal of Systematic and Evolutionary Microbiology, 66: 2831-2835.",
+  "Tian, Y.L., Zhao, Y.Q., Chen, B.H., Chen, S., Zeng, R. and Hu, B.S., 2020. Real-time PCR assay for detection of Dickeya fangzhongdai causing bleeding canker of pear disease in China. Journal of Integrative Agriculture, 19(4): 898-905.",
+  "Toaza, A., Flores, F., Caiza, R.B., Garrido, P., Salazar, A.D. and Garrido, S., 2025. First report of Dickeya fangzhongdai causing soft rot in bananas in Ecuador. Plant Disease, 109(3): 711.",
+  "Tsai, W.A., Lin, P.R. and Huang, C.J., 2019. First report of Dickeya fangzhongdai causing soft rot disease of Welsh onion in Taiwan. Journal of Plant Pathology, 101: 797-798.",
+  "U.S. EPA, 2018. Agricultural streptomycin, Washington, D. C.",
+  "USDA-APHIS, 2024. Dickeya. United States Department of Agriculture, Animal and Plant Health Inspection Service. https://www.aphis.usda.gov/plant-pests-diseases/dickeya.",
+  "van der Wolf, J., Krijger, M., Mendes, O., Kurm, V. and Gros, J., 2022. Natural infections of potato plants grown from minitubers with blackleg-causing soft rot Pectobacteriaceae. Microorganisms, 10(12): 2504.",
+  "Vézina, A., 2020. Banana-producing countries. ProMusa, https://www.promusa.org/banana-producing+countries+portal.",
+  "Wang, F., Tang, T., Mao, T., Guo, J.G.X. and Duan, Y., 2021. Occurrence of Dickeya fangzhongdai causing soft rot of banxia (Pinellia ternata) in China. Plant Disease, 105(10): 3288.",
+  "Yang, D., Du, C.J., Ye, Y., Pan, L.F., Zhang, J. and Fu, G., 2021. First report of Dickeya fangzhongdai causing peduncle soft rot of banana in China. Plant Disease, 106(7): 1980.",
+  "Yang, Y., Chen, Q., Zhou, J., Xu, J., Li, J. and Zhao, T., 2023. Soft rot disease of Belamcanda chinensis caused by Dickeya fangzhongdai in China. Physiological and Molecular Plant Pathology, 125: 101974.",
+  "Zhang, J., Sun, D., Shen, H., Pu, X., Liu, P., Lin, B. and Yang, Q., 2024. Dickeya fangzhongdai was prevalent and caused taro soft rot when coexisting with the Pectobacterium complex, with a preference for Araceae plants. Frontiers in Microbiology, 15: 1431047.",
+  "Zhou, A., Nie, J., Tian, Y., Chuan, J., Hu, B. and Zou, J., 2021. First report of Dickeya fangzhongdai causing soft rot in orchids in Canada. Plant Disease, 105(12): 4149."
+ ]
+}
