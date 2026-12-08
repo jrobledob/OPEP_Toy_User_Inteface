@@ -28,6 +28,7 @@ export default function App() {
   const { state, dispatch } = useStore();
   const [tab, setTab] = useState<Tab>('impact');
   const [selected, setSelected] = useState<string | null>(null);
+  const [confirmReset, setConfirmReset] = useState(false);
   const prog = reviewProgress(state);
   const { issues } = useModel();
   const approved = !!state.approved;
@@ -57,11 +58,17 @@ export default function App() {
           <input value={state.analyst} onChange={(e) => dispatch({ type: 'analyst', name: e.target.value })} aria-label="Analyst name" />
         </label>
         <button
+          title="Clears all review decisions and the audit log in this browser"
           onClick={() => {
-            if (confirm('Reset the demo? All review decisions and the audit log in this browser will be cleared.')) dispatch({ type: 'reset' });
+            if (confirmReset) {
+              dispatch({ type: 'reset' });
+              setConfirmReset(false);
+              setSelected(null);
+            } else setConfirmReset(true);
           }}
+          onBlur={() => setConfirmReset(false)}
         >
-          Reset demo
+          {confirmReset ? 'Click again to clear all decisions' : 'Reset demo'}
         </button>
       </div>
 

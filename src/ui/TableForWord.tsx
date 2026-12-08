@@ -17,6 +17,13 @@ export function TableForWord() {
         </button>
         <button className="btn" onClick={() => download(`${slug}_OPEP_table.csv`, toCsv(buildRecord(state)), 'text/csv')}>Export table (CSV)</button>
         <button className="btn" onClick={() => window.print()}>Print / save as PDF</button>
+        <button
+          className="btn"
+          title="For viewers where downloads are blocked"
+          onClick={() => navigator.clipboard?.writeText(JSON.stringify(buildRecord(state), null, 2)).catch(() => undefined)}
+        >
+          Copy JSON
+        </button>
         {!state.approved && <span className="small" style={{ color: 'var(--guidance)' }}>Not approved: this table is a draft.</span>}
       </div>
       <table className="xl print-table" style={{ width: 1198 }}>
